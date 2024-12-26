@@ -1,4 +1,4 @@
-## Post 0: Beginings
+## Post 0: Beginnings
 
 Hello Everyone... This is a project that was in conception a really really long time ago. So, it might take a very very long time for this to finish.
 So, here are some preliminary thoughts for the ideas of game and some goals i have for it.
