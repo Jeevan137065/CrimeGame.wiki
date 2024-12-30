@@ -1,5 +1,16 @@
 ## Post 1: Pre-Production
+ Hello Everyone, again... So, its the end of 2024. 
+ 
+And moving forward with next year, there is a lot of work to do in terms of coding, actually implementing stuff in game, drawing art assets ( they are so many) and general game feel and balance. For now, development will be divided into areas of intrests. 
 
+Like **Engine and Coding**, **Art and World**, **Game design and Balance** and **Story and Philosophy**
+
+This to ensure that i don't feel burn out just working one aspect and feeling dread looking at other areas with too much work left. So, in early I won't showing much as most work for now is done in design documentation (Yes, Really). Next Post onwards i will show progress on Map and Code.
+
+For now, here are some inspirations for world of this game I choose.
+
+![Mt Rainer Views](https://s1.1zoom.me/big3/847/USA_Scenery_Parks_Grasslands_Mountains_Mount_612673_5120x2560.jpg)
+![American Deset - Arizona](https://images8.alphacoders.com/111/thumb-1920-1114633.jpg)
 
 
 ## Post 0: Beginnings
